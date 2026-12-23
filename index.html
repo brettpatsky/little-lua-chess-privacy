@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -9,35 +9,71 @@
   h1 { font-size: 1.6em; }
   h2 { font-size: 1.15em; margin-top: 1.8em; }
   .updated { color: #666; font-size: 0.9em; }
+  table { border-collapse: collapse; margin: 0.8em 0; }
+  td, th { border: 1px solid #ccc; padding: 6px 10px; vertical-align: top; text-align: left; }
 </style>
 </head>
 <body>
 <h1>Privacy Policy for Little Lua's Chess Adventure</h1>
-<p class="updated">Last updated: December 20, 2026</p>
+<p class="updated">Last updated: December 23, 2026</p>
 
-<p>Little Lua's Chess Adventure ("the App") is developed by Brett Patsky ("we", "us"). This Privacy Policy explains how the App handles information.</p>
+<p>Little Lua's Chess Adventure ("the App") is developed by Brett Patsky ("we", "us"). It is made for children and their families. This Privacy Policy explains what the App keeps, where, why, for how long, and what parents can do about it.</p>
 
-<h2>No data collection</h2>
-<p>We do not collect any personal information. The App has no accounts, asks for no name, and sends nothing to us or to anybody else over the internet. It can be played without an internet connection.</p>
+<h2>In short</h2>
+<p>Almost everything in the App works without the internet and sends nothing anywhere. Only one part, <strong>Friends far away</strong> (chess by turns with friends on other devices), uses our server, and only after a parent or other grown-up has set it up. Even then we keep no full name, email address, phone number, age, location, photo, or contact list, and there is no chat of any kind.</p>
 
-<h2>Games between two devices on the same Wi-Fi</h2>
-<p>Two people on the same Wi-Fi network can play each other, each on their own device. For this, and only when somebody chooses to play that way, the App looks for other devices on the same local network that have the App open, and then exchanges what the game needs directly with the other device: the chess moves, the kind of game and clock, the game characters the players have picked, and a random number that tells the two devices apart. As with any network connection, the two devices also see each other's address on the local network. This stays on the local network. It does not pass through any server, and it contains no personal information. There is no chat.</p>
-<p>This is why the App asks Android for network permissions.</p>
+<h2>Playing on this device, and over home Wi-Fi</h2>
+<p>Games, the storybook, puzzles, trophies and settings are saved only on your own device. Uninstalling the App removes them.</p>
+<p>Two people on the same Wi-Fi network can play each other, each on their own device. For this, and only when somebody chooses to play that way, the App looks for other devices on the same local network that have the App open, and then exchanges what the game needs directly with the other device: the chess moves, the kind of game and clock, the game characters the players have picked, and a random number that tells the two devices apart. As with any network connection, the two devices also see each other's address on the local network. This stays on the local network and does not pass through any server. This is why the App asks Android for network permissions.</p>
 
-<h2>Local save data</h2>
-<p>The App saves game progress (games, stories, trophies, and settings) only on your own device. This data is not accessible to us or any third party. Uninstalling the App removes it.</p>
+<h2>Friends far away: what our server keeps</h2>
+<p>Friends far away is off until a grown-up sets it up on the device (after answering a sum meant for grown-ups) and agrees to what is described here. Friends are added only by a code of six letters that one player gives the other in person or through their parents; a code works once and stops working after a day. There is no list of players and no searching for players.</p>
+<p><strong>Open to anyone</strong> is a second choice, also off until a grown-up turns it on (on the grown-ups' page, after the same sum). Then our server may offer the child to another player who has it turned on and plays at about the same level, as somebody to ask for a game, and the child may ask such a player. A request says only "Someone wants to play", with the asker's picture from the App: the child can say yes or no, and a no tells the asker only that they can't play now. Such players never see each other's chosen name, only the picture and the App's name for that character, and the moves; they do not become friends, and there is no chat. A player can block another, who then can't ask again, and their games end. A grown-up can turn it off at any time.</p>
+<table>
+  <tr><th>What</th><th>Why</th></tr>
+  <tr><td>A random number for the player, and a secret random key for each of their devices</td><td>To know whose moves are whose, and that a move comes from that player's device. They are made by our server and say nothing about the child.</td></tr>
+  <tr><td>A picture chosen from the App's own characters</td><td>So friends can tell their games apart. Nothing is uploaded: only the name of the picture.</td></tr>
+  <tr><td>A name of one word, if the child chooses one (for example a first name or a made-up name)</td><td>Shown to the friends they have added, and to nobody else. It must be a single word of letters, so it can't be a full name, a number or an address, and rude or unkind words are refused.</td></tr>
+  <tr><td>The list of friends, and the games: moves, whose turn it is, how each game ended, and whether the in-game coach helped</td><td>To play the games.</td></tr>
+  <tr><td>A recovery code (kept only in a form that can't be read back)</td><td>So a grown-up can move the games to another device.</td></tr>
+  <tr><td>If a grown-up turns notifications on: the device's notification address from Google's Firebase Cloud Messaging</td><td>To tell the device when a friend has moved, or a game has finished, while the App is closed. The notification says which friend (by the name of one word they chose, or "Your friend") and nothing else; for a player who isn't a friend it says "The other player" or "Someone", never a name.</td></tr>
+  <tr><td>If a grown-up turns on Open to anyone: that it is on, a number for how well the player plays (a guess made on the device from games against the App, then changed by games with other players), how many requests were made that day, requests waiting for an answer, and the players they have blocked</td><td>To offer them to players at about the same level, to pass on requests and answers, to limit how often a player can ask, and so that blocked players are never offered again.</td></tr>
+  <tr><td>When the player was last seen</td><td>To forget players who stop playing (below).</td></tr>
+  <tr><td>The internet address (IP address) a request comes from</td><td>Used at that moment to slow down anybody sending too many requests, and kept in the server's request log (below) to keep the service working and secure. Never used to find out who or where anybody is.</td></tr>
+</table>
+<p>The random numbers and keys, the notification address and the IP address are persistent identifiers. We use them only for the internal operations of Friends far away described above: to run the games, to deliver its notifications, and to keep the service secure. We do not use them, or anything else, to build a profile of anybody, for advertising, or to contact anybody, and we do not sell or share them.</p>
+<p>Friends see the picture, the name of one word (if there is one), the moves, and whether the coach helped. Players who aren't friends (Open to anyone) see the picture, the moves and whether the coach helped, never the name. Each player may also give their friends nicknames: these stay on their own device and are never sent to us.</p>
 
-<h2>No third-party services</h2>
-<p>The App has no advertising, no analytics, no in-app purchases, and no third-party SDKs that collect or transmit data.</p>
+<h2>Who else handles it</h2>
+<p>Our server runs on Google Cloud (Cloud Run and Firestore, in the United States), and notifications go through Google's Firebase Cloud Messaging. Google handles this data for us as our service provider, only to provide those services. The App has no advertising, no analytics, and no other third-party services. Its one in-app purchase, the full game, is made entirely through Google Play: we never see payment details or who bought it, and our server is not told.</p>
+
+<h2>How long it is kept</h2>
+<ul>
+  <li>A friend's code: until it is used, or for one day.</li>
+  <li>A request from a player who isn't a friend: until it is answered, or for one day.</li>
+  <li>Whether a player is open to anyone, and their level: until a grown-up turns Open to anyone off (the level is kept, for if it is turned on again), or the player is forgotten.</li>
+  <li>A finished game: 30 days after it ends, or sooner if both players remove it.</li>
+  <li>A player who hasn't used Friends far away for 400 days is forgotten, with all their games and friends.</li>
+  <li>The server's request log, with IP addresses: 30 days.</li>
+  <li>"Forget everything" (below) removes a player at once.</li>
+</ul>
+<p>Our server checks this every day and deletes what is due.</p>
+
+<h2>Parents' choices</h2>
+<ul>
+  <li><strong>Review</strong>: everything kept about a player is shown in the App: their picture and name, their friends and their games.</li>
+  <li><strong>Delete</strong>: on the grown-ups' page of Friends far away, "Forget everything" removes the player's picture, name, friends, games and devices from our server at once. Their friends' games with them end.</li>
+  <li><strong>Stop</strong>: after "Forget everything" nothing more is collected unless a grown-up sets Friends far away up again. Notifications and Open to anyone can be turned off on the grown-ups' page at any time.</li>
+  <li>You can also write to us (below) and we will delete a player's data, or answer questions about it.</li>
+</ul>
 
 <h2>Children's privacy</h2>
-<p>The App is made for families and children. Because it collects no personal information from anyone, including children, there is nothing to share, sell, or delete.</p>
+<p>The App is made for children. It collects no personal information from them: Friends far away keeps only what is listed above, a grown-up sets it up first, and there is no chat, no searching for players and nothing that lets anybody send a child words or pictures. Players who aren't friends can only ask for a game, and only if a grown-up has turned on Open to anyone.</p>
 
 <h2>Changes to this policy</h2>
-<p>If this policy changes (for example, if a future update adds online features), this page will be updated and the "Last updated" date above will change accordingly.</p>
+<p>If this policy changes, this page will be updated and the "Last updated" date above will change accordingly. If a change would mean keeping anything more about children, we will ask a parent first.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy can be sent to: <a href="mailto:brettpatsky@outlook.com">brettpatsky@outlook.com</a></p>
-
+<p>Brett Patsky. Questions about this policy, or requests to see or delete a player's data, can be sent to: <a href="mailto:brettpatsky@outlook.com">brettpatsky@outlook.com</a></p>
 </body>
 </html>
